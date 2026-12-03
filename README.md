@@ -1,101 +1,148 @@
-![App1](img/App1.png)
-![App2](img/App2.png)
-![App3](img/App3.png)
-![App4](img/App4.png)
-![App5](img/App5.png)
-![App6](img/App6.png)
-![App7](img/App7.png)
-![App8](img/App8.png)
-![App9](img/App9.png)
-![App10](img/App10.png)
-![App11](img/App11.png)
-![App12](img/App12.png)
-![App13](img/App13.png)
-![App14](img/App14.png)
-![App15](img/App15.png)
-![App16](img/App16.png)
-![App17](img/App17.png)
-![App18](img/App18.png)
-![App19](img/App19.png)
-![App20](img/App20.png)
-![App21](img/App21.png)
-![App22](img/App22.png)
-![App23](img/App23.png)
-![App24](img/App24.png)
-![App25](img/App25.png)
-![App26](img/App26.png)
-![App27](img/App27.png)
-![App28](img/App28.png)
-![App29](img/App29.png)
-![App30](img/App30.png)
-![App31](img/App31.png)
-![App32](img/App32.png)
-![App33](img/App33.png)
-![App34](img/App34.png)
-![App35](img/App35.png)
-![App36](img/App36.png)
-![App37](img/App37.png)
-![App38](img/App38.png)
-![App39](img/App39.png)
-![App40](img/App40.png)
-![App41](img/App41.png)
-![App42](img/App42.png)
-![App43](img/App43.png)
-![App44](img/App44.png)
-![App45](img/App45.png)
-![App46](img/App46.png)
-![App47](img/App47.png)
-![App48](img/App48.png)
-![App49](img/App49.png)
-![App50](img/App50.png)
-![App51](img/App51.png)
-![App52](img/App52.png)
-![App53](img/App53.png)
-![App54](img/App54.png)
-![App55](img/App55.png)
-![App56](img/App56.png)
-![App57](img/App57.png)
-![App58](img/App58.png)
-![App59](img/App59.png)
-![App60](img/App60.png)
-![App61](img/App61.png)
-![App62](img/App62.png)
-![App63](img/App63.png)
-![App64](img/App64.png)
-![App65](img/App65.png)
-![App66](img/App66.png)
-![App67](img/App67.png)
-![App68](img/App68.png)
-![App69](img/App69.png)
-![App70](img/App70.png)
-![App71](img/App71.png)
-![App72](img/App72.png)
-![App73](img/App73.png)
-![App74](img/App74.png)
-![App75](img/App75.png)
-![App76](img/App76.png)
-![App77](img/App77.png)
-![App78](img/App78.png)
-![App79](img/App79.png)
-![App80](img/App80.png)
-![App81](img/App81.png)
-![App82](img/App82.png)
-![App83](img/App83.png)
-![App84](img/App84.png)
-![App85](img/App85.png)
-![App86](img/App86.png)
-![App87](img/App87.png)
-![App88](img/App88.png)
-![App89](img/App89.png)
-![App90](img/App90.png)
-![App91](img/App91.png)
-![App92](img/App92.png)
-![App93](img/App93.png)
-![App94](img/App94.png)
-![App95](img/App95.png)
-![App96](img/App96.png)
-![App97](img/App97.png)
-![App98](img/App98.png)
-![App99](img/App99.png)
-![App100](img/App100.png)
-![App101](img/App101.png)
+# Super Dolores: una SuperApp completa
+
+**Mensajería · Pagos · Comercio · Transporte en un solo ecosistema**
+
+_Mini-apps, permisos, eventos, lealtad y métricas de retención_
+
+
+## 📸 Capturas de las pruebas (ciclo rojo → verde)
+
+🔴 **Rojo**: se escribe la prueba y falla. 🟢 **Verde**: se escribe el mínimo código y pasa.
+
+### Inicio
+
+**🔴 Rojo** — `test/dominio_test.dart`
+
+![🔴 Rojo test/dominio_test.dart](./img/01_rojo_dominio_test.png)
+
+**🟢 Verde** — `lib/dominio/dinero.dart`
+
+![🟢 Verde lib/dominio/dinero.dart](./img/02_verde_dinero.png)
+
+**🟢 Verde** — `lib/dominio/excepciones.dart`
+
+![🟢 Verde lib/dominio/excepciones.dart](./img/03_verde_excepciones.png)
+
+**📷** — `lib/dominio/monedero.dart`
+
+![📷 lib/dominio/monedero.dart](./img/04_captura_monedero.png)
+
+**📷** — `lib/dominio/eventos.dart`
+
+![📷 lib/dominio/eventos.dart](./img/05_captura_eventos.png)
+
+**📷** — `lib/dominio/mensajeria.dart`
+
+![📷 lib/dominio/mensajeria.dart](./img/06_captura_mensajeria.png)
+
+**📷** — `lib/dominio/comercio.dart`
+
+![📷 lib/dominio/comercio.dart](./img/07_captura_comercio.png)
+
+**📷** — `lib/dominio/transporte.dart`
+
+![📷 lib/dominio/transporte.dart](./img/08_captura_transporte.png)
+
+**📷** — `lib/dominio/mini_app.dart`
+
+![📷 lib/dominio/mini_app.dart](./img/09_captura_mini_app.png)
+
+**📷** — `lib/dominio/contexto.dart`
+
+![📷 lib/dominio/contexto.dart](./img/10_captura_contexto.png)
+
+**📷** — `lib/dominio/plataforma.dart`
+
+![📷 lib/dominio/plataforma.dart](./img/11_captura_plataforma.png)
+
+**📷** — `lib/dominio/plataforma.dart`
+
+![📷 lib/dominio/plataforma.dart](./img/12_captura_plataforma.png)
+
+**📷** — `lib/dominio/plataforma.dart`
+
+![📷 lib/dominio/plataforma.dart](./img/13_captura_plataforma.png)
+
+**📷** — `lib/dominio/analitica.dart`
+
+![📷 lib/dominio/analitica.dart](./img/14_captura_analitica.png)
+
+**📷** — `lib/dominio/notificaciones.dart`
+
+![📷 lib/dominio/notificaciones.dart](./img/15_captura_notificaciones.png)
+
+**📷** — `lib/dominio/sugerencias.dart`
+
+![📷 lib/dominio/sugerencias.dart](./img/16_captura_sugerencias.png)
+
+**📷** — `test/servicios_test.dart`
+
+![📷 test/servicios_test.dart](./img/17_captura_servicios_test.png)
+
+**📷** — `test/vms_test.dart`
+
+![📷 test/vms_test.dart](./img/18_captura_vms_test.png)
+
+**📷** — `lib/presentacion/vm/inicio_vm.dart`
+
+![📷 lib/presentacion/vm/inicio_vm.dart](./img/19_captura_inicio_vm.png)
+
+**📷** — `lib/presentacion/vm/monedero_vm.dart`
+
+![📷 lib/presentacion/vm/monedero_vm.dart](./img/20_captura_monedero_vm.png)
+
+**📷** — `lib/presentacion/vm/chat_vm.dart`
+
+![📷 lib/presentacion/vm/chat_vm.dart](./img/21_captura_chat_vm.png)
+
+**📷** — `lib/presentacion/vm/tienda_vm.dart`
+
+![📷 lib/presentacion/vm/tienda_vm.dart](./img/22_captura_tienda_vm.png)
+
+**📷** — `lib/presentacion/vm/viajes_vm.dart`
+
+![📷 lib/presentacion/vm/viajes_vm.dart](./img/23_captura_viajes_vm.png)
+
+**📷** — `lib/presentacion/vm/metricas_vm.dart`
+
+![📷 lib/presentacion/vm/metricas_vm.dart](./img/24_captura_metricas_vm.png)
+
+**📷** — `lib/main.dart`
+
+![📷 lib/main.dart](./img/25_captura_main.png)
+
+**📷** — `lib/presentacion/pantallas/widgets.dart`
+
+![📷 lib/presentacion/pantallas/widgets.dart](./img/26_captura_widgets.png)
+
+**📷** — `lib/presentacion/pantallas/pantalla_inicio.dart`
+
+![📷 lib/presentacion/pantallas/pantalla_inicio.dart](./img/27_captura_pantalla_inicio.png)
+
+**📷** — `lib/presentacion/pantallas/pantalla_chat.dart`
+
+![📷 lib/presentacion/pantallas/pantalla_chat.dart](./img/28_captura_pantalla_chat.png)
+
+**📷** — `lib/presentacion/pantallas/pantalla_monedero.dart`
+
+![📷 lib/presentacion/pantallas/pantalla_monedero.dart](./img/29_captura_pantalla_monedero.png)
+
+**📷** — `lib/presentacion/pantallas/pantalla_tienda.dart`
+
+![📷 lib/presentacion/pantallas/pantalla_tienda.dart](./img/30_captura_pantalla_tienda.png)
+
+**📷** — `lib/presentacion/pantallas/pantalla_viajes.dart`
+
+![📷 lib/presentacion/pantallas/pantalla_viajes.dart](./img/31_captura_pantalla_viajes.png)
+
+**📷** — `lib/presentacion/pantallas/pantalla_metricas.dart`
+
+![📷 lib/presentacion/pantallas/pantalla_metricas.dart](./img/32_captura_pantalla_metricas.png)
+
+**📷** — `lib/presentacion/pantallas/pantalla_horoscopo.dart`
+
+![📷 lib/presentacion/pantallas/pantalla_horoscopo.dart](./img/33_captura_pantalla_horoscopo.png)
+
+**📷** — `lib/presentacion/pantallas/pantalla_horoscopo.dart`
+
+![📷 lib/presentacion/pantallas/pantalla_horoscopo.dart](./img/34_captura_pantalla_horoscopo.png)
